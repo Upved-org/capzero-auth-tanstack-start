@@ -1,0 +1,27 @@
+{
+  "name": "capzero-auth-tanstack-start",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "dev": "node --env-file=.env node_modules/vite/bin/vite.js --host 127.0.0.1 --port 3100",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "capzero-auth-express": "https://codeload.github.com/Upved-org/capzero-auth-express/tar.gz/a6e09d9ec0bc68f790fdc3f3febc018f4e47b2fa",
+    "@tanstack/react-start": "1.170.0",
+    "@tanstack/react-router": "1.170.46",
+    "@vitejs/plugin-react": "6.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "8.4.1",
+    "typescript": "7.0.2",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0"
+  }
+}
