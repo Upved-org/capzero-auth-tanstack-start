@@ -22,3 +22,7 @@ https://localhost:3000 {
   reverse_proxy 127.0.0.1:3100
 }
 ```
+
+## Add to an existing application
+
+Add the callback, login, logout, refresh and API file routes from src/routes to your project. Use the account route’s server function from its loader and keep the credential in the server environment. Generate the route tree with your existing Start build.
