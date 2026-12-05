@@ -13,7 +13,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "capzero-auth-express": "https://codeload.github.com/Upved-org/capzero-auth-express/tar.gz/a6e09d9ec0bc68f790fdc3f3febc018f4e47b2fa",
+    "capzero-auth-express": "https://codeload.github.com/Upved-org/capzero-auth-express/tar.gz/88e352094398fcc9e575093ef9f849be7b4a16f9",
     "@tanstack/react-start": "1.170.0",
     "@tanstack/react-router": "1.170.46",
     "@vitejs/plugin-react": "6.3.1",

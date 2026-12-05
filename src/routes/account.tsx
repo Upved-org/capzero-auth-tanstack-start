@@ -22,6 +22,12 @@ function Account() {
     return (
       <main>
         <h1>Access denied</h1>
+        <form method="post" action="/refresh">
+          <button>Refresh session</button>
+        </form>
+        <form method="post" action="/login">
+          <button>Sign in again</button>
+        </form>
       </main>
     );
   return (
